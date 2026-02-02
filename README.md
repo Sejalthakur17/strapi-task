@@ -28,5 +28,4 @@ URL: http://localhost:1337/admin
 - Published (Boolean)
 
 ## Loom Video
-<PASTE LOOM LINK HERE>
-
+https://www.loom.com/share/9664af2a147941afb683f7257a962102
