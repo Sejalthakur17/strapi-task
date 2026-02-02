@@ -129,3 +129,14 @@ dist
 build
 .strapi-updater.json
 .strapi-cloud.json
+
+############################
+# Strapi / Node.js
+############################
+
+node_modules/
+.env
+dist/
+.cache/
+.tmp/
+
